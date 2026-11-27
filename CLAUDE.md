@@ -3,19 +3,26 @@
 ## Structure
 
 ```
-/images                          # git-ignored; global aesthetic reference images
+/images                          # git-ignored; global reference images (artists; /design for design refs)
 /content                         # all content we create
   /{mm-yy}                       # month-year, e.g. 11-26
     /{video-title}               # one folder per video
     /{series}/{part-n-title}     # or, for a series, one folder per part
+      idea.md                    # the raw idea, refined and extremely concise (via /idea)
       transcript.md              # what Marcelo actually said, chunked, with images inline
       script.md                  # a script we generate from research + ideation
       research.md                # all research for the video, incl. image credits
       brief.md                   # optional for now
       /library                   # git-ignored; every asset for this video
         /images                  # images pulled via the image-search skill
-/.claude/skills                  # project skills (marcelo-brand, image-search)
+/motion                          # Remotion project for motion graphics
+  /src                           # compositions, registered in src/Root.tsx
+/.claude/skills                  # project skills (idea, marcelo-brand, image-search, motion-graphics, remotion-*)
 ```
+
+## Ideas
+
+A video starts as an idea. When Marcelo vents a potential video idea, use the `idea` skill: create `content/{mm-yy}/{video-title}/` for the current month and write `idea.md`, the idea distilled to its sharpest, most concise form. Script, research, and transcript come later.
 
 ## Transcript vs. script
 
@@ -33,6 +40,14 @@ A video folder has one or both of these. They are different things; don't mix th
 **`script.md`**: a script we generate together from research and ideation, to be said on camera.
 - Written in Marcelo's voice (use the `marcelo-brand` skill).
 - No image search at this stage. Images come later, once there is a transcript of what was delivered.
+
+## Motion graphics
+
+`motion/` is a Remotion project for simple motion graphics that drive a video's core idea home. To make them, use the `motion-graphics` skill. It covers picking moments, design, people, code layout, rendering, and credits.
+- How anything we design looks lives in `marcelo-brand/references/design.md` (taken from Marcelo's website). Painting art direction lives in `paintings.md`.
+- Finished graphics render to the video's `library/motion/`. View them there; `npm run dev` in `motion/` is only for editing.
+
+**Where things live:** reference files hold taste, and skills hold workflow. `marcelo-brand` is who Marcelo is and how things look. `image-search` and `motion-graphics` are the workflows that read it. The `remotion-*` skills are tooling.
 
 ## Conventions
 

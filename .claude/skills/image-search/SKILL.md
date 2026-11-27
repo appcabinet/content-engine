@@ -7,7 +7,7 @@ description: Find and download classical, public-domain paintings that visually 
 
 Find real paintings that express the *idea* being spoken about, in Marcelo's aesthetic, then save them into the video's workspace.
 
-Before searching, read `.claude/skills/marcelo-brand/references/aesthetic.md`. It defines the style (Romantic sublime, Friedrich as the anchor), the artists, and what to avoid.
+Before searching, read `.claude/skills/marcelo-brand/references/paintings.md`. It defines the style (Romantic sublime, Friedrich as the anchor), the artists, and what to avoid.
 
 ## 1. Turn ideas into images
 

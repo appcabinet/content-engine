@@ -2,3 +2,6 @@ images/
 .DS_Store
 .env
 **/library/
+
+# Remotion assets (portraits etc.); originals live in each video's library/
+motion/public/

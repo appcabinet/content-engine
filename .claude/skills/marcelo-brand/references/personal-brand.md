@@ -149,3 +149,12 @@ I am called to seek God in everything that I do and share what I learn with the 
 - I've made creators hundreds of thousands of dollars.
 - I've worked in technology for 5 years, as a software engineer.
 - I've worked in music studios and recording artists.
+
+## On camera
+
+How Marcelo shows up in his videos:
+
+- Vulnerable
+- Raw
+- Dressed nicely
+- Beautiful office
