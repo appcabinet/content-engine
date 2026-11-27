@@ -1,0 +1,4 @@
+images/
+.DS_Store
+.env
+**/library/
