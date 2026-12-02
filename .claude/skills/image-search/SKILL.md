@@ -71,7 +71,7 @@ If an image is off-aesthetic or too low-res, delete it and leave it out of `rese
 
 ## 5. Save
 
-Save into the video folder: `content/{mm-yy}/{video}/library/images/`. `library/` is git-ignored.
+Save into the video folder: `content/{mm-yyyy}/{title}/library/images/`. `library/` is git-ignored.
 
 ```bash
 curl -sSL -o "library/images/friedrich_wanderer-above-the-sea-of-fog_1818.jpg" "<clean image_url>"

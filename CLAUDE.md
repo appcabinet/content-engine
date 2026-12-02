@@ -3,35 +3,39 @@
 ## Structure
 
 ```
-/images                          # git-ignored; global reference images (artists; /design for design refs)
+/images                          # git-ignored; global reference images (artists; /design for design refs; /thumbnails for thumbnail refs; /marcelo for face photos)
 /broll                           # git-ignored; global video b-roll library, indexed in catalog.json (broll skill)
 /content                         # all content we create
-  /{mm-yy}                       # month-year, e.g. 11-26
-    /{video-title}               # one folder per video
+  /{mm-yyyy}                     # month-year, e.g. 12-2026
+    /{title}                     # one folder per piece of content (kebab-case)
     /{series}/{part-n-title}     # or, for a series, one folder per part
-      idea.md                    # the raw idea, refined and extremely concise (via /idea)
+      data.md                    # links and metadata: Notion page, published URLs, Meta ad links, etc.
+      idea.md                    # a rough sketch of the idea, in Marcelo's words
       transcript.md              # what Marcelo actually said, chunked, with images inline
       script.md                  # a script we generate from research + ideation
       research.md                # all research for the video, incl. image credits
       brief.md                   # optional for now
       words.json                 # word-level timestamps from transcribing the raw footage
       edl.json                   # the chosen takes: source, in, out, why
+      /channels                  # derivatives of this piece (repurpose skill)
+        x.md, linkedin.md, reels.md, ads.md   # 10 each
       /edit                      # HyperFrames project: the edit itself, as HTML
       /exports                   # rendered videos
       /library                   # git-ignored; every asset for this video
         /raw                     # camera footage
         /proxies                 # H.264 1080p copies for editing
         /images                  # images pulled via the image-search skill
+        /thumbnails              # generated thumbnails, thumb-n.png (thumbnail skill)
         /broll                   # clips pulled from /broll via the broll skill
         /motion                  # rendered Remotion graphics
 /motion                          # Remotion project for motion graphics
   /src                           # compositions, registered in src/Root.tsx
-/.claude/skills                  # project skills (idea, marcelo-brand, marcelo-writing, copywriter, image-search, motion-graphics, launch, newsletter, broll, hyperframes-*, media-use, remotion-*, resend-*)
+/.claude/skills                  # project skills (new, repurpose, marcelo-brand, marcelo-writing, copywriter, image-search, social-search, ad-search, maxed, motion-graphics, launch, newsletter, broll, thumbnail, higgsfield-*, hyperframes-*, media-use, remotion-*, resend-*)
 ```
 
-## Ideas
+## New content
 
-A video starts as an idea. When Marcelo vents a potential video idea, use the `idea` skill: create `content/{mm-yy}/{video-title}/` for the current month and write `idea.md`, the idea distilled to its sharpest, most concise form. Script, research, and transcript come later.
+Every piece starts with the `new` skill (`/new`). Its script scaffolds `content/{mm-yyyy}/{title}/` with `library/`, `channels/` and `exports/`, and whatever Marcelo hands over goes into the matching file: an idea into `idea.md` (a rough sketch, not compressed), an article into `article.md`, a script into `script.md`. Only create the `.md` files a piece actually needs.
 
 ## Transcript vs. script
 
@@ -50,6 +54,12 @@ A video folder has one or both of these. They are different things; don't mix th
 - Written in Marcelo's voice (use the `marcelo-writing` skill).
 - No image search at this stage. Images come later, once there is a transcript of what was delivered.
 
+## Repurposing and the pipeline
+
+Once a long-form piece has a transcript or article, the `repurpose` skill turns it into derivatives in `{title}/channels/`: X posts, LinkedIn posts, reel scripts, and ad scripts, ten each, mostly reworked from Marcelo's own lines.
+
+Everything stays local until we agree to move a piece forward. Small posts can go out straight from `channels/`. When something gets filmed or run as an ad, it **graduates**: it gets its own `content/{mm-yyyy}/{title}/` folder with a `script.md`, and a row in the Notion **Content Pipeline** at status **Scripted**, with its Format tagged. That folder's `data.md` holds the Notion link.
+
 ## Motion graphics
 
 `motion/` is a Remotion project for simple motion graphics that drive a video's core idea home. To make them, use the `motion-graphics` skill. It covers picking moments, design, people, code layout, rendering, and credits.
@@ -62,11 +72,12 @@ Videos are edited with HyperFrames: `edit/` is an HTML project where each clip, 
 - B-roll lives in `/broll`; find and pull it with the `broll` skill.
 - Media must sit inside the video's folder, so pull assets with `cp -c` (an APFS clone: instant, no extra disk).
 
-**Where things live:** reference files hold taste, and skills hold workflow. `marcelo-brand` is who Marcelo is and how things look; `marcelo-writing` is how he writes, and `copywriter` writes in that voice and scores the result against a rubric. `image-search` and `motion-graphics` are the workflows that read it. `newsletter` broadcasts an article to the email list via the Resend MCP. The `remotion-*` and `resend*` skills are tooling.
+**Where things live:** reference files hold taste, and skills hold workflow. `marcelo-brand` is who Marcelo is and how things look; `marcelo-writing` is how he writes, and `copywriter` writes in that voice and scores the result against a rubric. `image-search` and `motion-graphics` are the workflows that read it. `social-search` uses the Eden MCP to find the hooks, angles, and formats outperforming on a video's topic, and writes them into `research.md` before scripting. `ad-search` does the same for paid ads via the Foreplay MCP: long-running ads on a topic or offer, their hooks, angles, formats, offers and CTAs. Every ad is for Maxed, Marcelo's SaaS; `maxed` is its brand, business and design source of truth (Notion docs + `references/design.md`), kept separate from `marcelo-brand`. `newsletter` broadcasts an article to the email list via the Resend MCP. `repurpose` turns a long-form piece into social posts, reels and ads, and graduates the chosen ones to Notion. The `remotion-*` and `resend*` skills are tooling.
 
 ## Conventions
 
-- New videos go in `content/{mm-yy}/{video-title}/` using the current month and year. Series go in `content/{mm-yy}/{series}/{part-n-title}/`.
+- New content goes in `content/{mm-yyyy}/{title}/` using the current month and year. Series go in `content/{mm-yyyy}/{series}/{part-n-title}/`.
+- `data.md` holds links and metadata that don't belong in the content files: the Notion page, published URLs (Substack, Instagram, YouTube, X, LinkedIn), Meta ad links, Resend broadcast IDs. Keep `script.md`, `article.md` and the rest clean of it.
 - `research.md` holds everything researched for the video: notes, sources, and a credit line for every image in `library/images/`.
 - `library/` is the video's asset workspace (images, video, audio). Any `library/` directory is git-ignored, so the text files can be pushed without assets.
 - Nothing in `/images`, `/broll`, or any `library/` is committed.

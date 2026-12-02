@@ -1,35 +1,41 @@
 # Thumbnail style
 
-**Dan Koe's simplicity, in Marcelo's palette.** One person, a few words, a lot of empty space. A thumbnail should read in under a second at 120px wide.
+**Hyper-minimalist and cinematic, in Marcelo's three colours.** A plain backdrop, the people, at most one prop, and huge all-caps words. It should read in under a second at 120px wide.
 
-## What we take from Dan Koe
+## The three modes
 
-From the references in `/images/thumbnails/` (`dan-koe-*.jpg`):
+Pick one per thumbnail. Every thumbnail uses exactly one.
 
-- **One subject, chest-up, direct gaze.** Serious and calm, never a shocked YouTube face. Hands steepled or still. The face is the hook.
-- **Subject on one side, words on the other.** The person fills about half the frame, the opposite half is quiet negative space for the text.
-- **A quiet, out-of-focus background.** A dim room, a grey wall, soft bokeh. Low contrast, near-monochrome, nothing that competes with the face. Black-and-white works too (`dont-become-a-content-creator`).
-- **Two to four words, very heavy, stacked.** A fat sans in two or three short lines, left-aligned.
-- **One line in a box.** The words that carry the idea sit in a solid rectangle (`dangerously`, `content creator`, `full breakdown`). That box is the only "design" on the page.
-- **Dark clothing, muted grade.** No saturated colour except the one signal.
+| Mode | Backdrop | Text | Accent |
+|---|---|---|---|
+| **White** | `#F5F5F5` | Black `#292929` | Orange `#EE7C2F` |
+| **Orange** | Orange `#EE7C2F` | White | Black `#292929` |
+| **Black** | `#292929` | White | Orange `#EE7C2F` |
 
-`be-delusional` (a crowd of famous faces) and `niksetting-thumbnail` (bright blue grid, yellow money text) are reference for *energy*, not for look. The money-number idea from Nik Setting is useful. The yellow-on-blue isn't us.
+- The **accent** goes on one small element: an arrow, a symbol, or one word. Never more.
+- The **backdrop** is a seamless, empty studio wall in the mode's colour. No grid, no room, no texture, no gradient beyond natural light falloff.
+- **Clothing** is plain black, or white on the black mode, so nothing competes with the colours.
+- **Only three colours** in the frame, plus skin tones.
 
-## What makes it Marcelo's
+## Type
 
-The rules in `marcelo-brand/references/design.md` hold, with two thumbnail exceptions noted below.
+- **ALL CAPS, always.**
+- Extra-heavy bold sans, flat fill: no outline, glow or shadow.
+- Huge: the biggest element in the frame. One or two lines, 2–6 words.
+- Never over a face.
 
-- **Greys plus one orange.** The box is accent orange `#EE7C2F` with white text, where Dan Koe uses white with black text. Everything else is grey or white. Orange appears once.
-- **Typeface:** Source Sans 3 at weight 900. It's the brand's body face pushed to its heaviest, close to Dan Koe's geometric bold.
-- **Lowercase or sentence case.** No all-caps. `become dangerously articulate` is the model.
-- **Grade:** desaturated, cool-grey, filmic, deep soft blacks. Restrained, not glossy.
-- **Words are Marcelo's words.** Use the video's own concept or number, as he says it. Don't invent a claim the video doesn't back up.
+## Composition
 
-Thumbnail exceptions to `design.md`: type is larger and heavier than anything else in the brand, and the subject is a photograph, not geometry. Everything else (one signal colour, no gradients, no glows, no logos or handles, low ornament) still applies.
+- **Cinematic:** a still from a well-shot film. Soft directional key light, gentle shadows, a subtle rim on hair and shoulders, shallow depth of field.
+- **Hyper-minimalist:** lots of empty backdrop. One prop at most, and only if it carries the idea (for example, a sheet of paper with a few drawn boxes and arrows for a planning session).
+- **Symmetry or a strong third.** Two people: facing each other across a table, Marcelo on the left. Marcelo alone: on one third, with the text on the other side or across the top.
+- Text across the top, people below it, faces crisp.
 
-## Layout
+## Marcelo
 
-- 16:9, rendered at 3840×2160.
-- Text block vertically centred, 110px (at 1080p) from the edge, on the side opposite the face.
-- 150px type at 1080p, 2–3 lines. One line boxed.
-- Nothing ever overlaps a face.
+- A **Latino man with fair, light skin**, short dark hair and dark brown eyes. Always use the three face photos (see SKILL.md), and state his ethnicity and skin tone in the prompt. Without that the model has drifted, making him look South Asian and darker.
+- Retouch only: clean-shaven, clear skin, no spots, bumps or eye bags. Crisp and professional, never a different face.
+
+## References
+
+`images/thumbnails/` holds thumbnails Marcelo likes for structure, not colour. Dan Koe's are for simplicity and one boxed line; Nik Setting's is for two people brainstorming at a table under a huge number. Borrow the composition in words. Don't pass these images to Higgsfield.

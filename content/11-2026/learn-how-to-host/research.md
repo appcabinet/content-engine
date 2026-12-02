@@ -109,7 +109,7 @@ Every number below links to its source. Where sources disagree, the disagreement
 
 - **The host as King.** In Moore & Gillette's King archetype, the King orders the realm and blesses those in it. Hrothgar builds the hall, the *hlaford* keeps the bread, and the ring-giver distributes. The man who hosts creates a small, ordered world and blesses the people in it. The shadow is the Tyrant (the Roman host showing off peacocks to dominate) or the Weakling (never hosting at all).
 - **The host as Magician.** The symposiarch controls the mix. He reads the room, sets the tone, steers the conversation, and judges when the evening should turn.
-- This ties into the masculine-archetypes series (`content/11-26/masculine-archetypes/`).
+- This ties into the masculine-archetypes series (`content/11-2026/masculine-archetypes/`).
 
 ## Strongest lines for the piece
 

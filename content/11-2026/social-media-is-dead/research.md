@@ -109,3 +109,38 @@ Three variations of one idea: the creator as a factory worker. There's no transc
 | `library/motion/social-media-is-dead-01a-assembly-line.mp4` | **Chosen.** One continuous, seamless 16s loop: the line is already running with everything labelled. Creators stand along a conveyor, each adding a creative (a cube). At a test line, most creatives drop off; two per loop turn orange and run on: the winning angle. | "The creator is literally a means of production… not different than a factory worker" |
 | `library/motion/social-media-is-dead-01b-interchangeable.mp4` | Dark. Rows of identical creators are stamped out while a count climbs to 341,000. One turns orange, is pulled from the grid, and an identical grey one takes its place. | "Businesses like Trybe completely commodify the creator" / "The creator has never mattered less" |
 | `library/motion/social-media-is-dead-01c-the-machine.mp4` | An orange creator rides a belt into a plain box. Out the other side comes a steady line of identical grey creatives. The orange never comes back out. | "It is content built around optimization… no longer about creative self-expression" |
+
+## Paid ads
+
+*Foreplay, 1 Dec 2026. Maxed SaaS (free trial), founder-led video built on "The Creator is Dead". Queries: "DMs leads", "high ticket coaching CRM", competitor HighLevel. Filters: video, ≥30 days running, English, since 1 Mar 2026. Credits used: ~45.*
+
+**The bridge from the article to Maxed:** if followers don't decide reach any more, a creator can't judge their business by followers or views either. What matters is which posts turn into calls and cash. That is Maxed's key message ("See exactly what content turns followers into paying clients"), and it isn't in the Marketing Angles library yet. The closest angles are "Stuck at 10K?" and "Maxed keeps all your leads in one place", so this would be a new angle: **views don't pay you.**
+
+### What's working
+- **Hooks:**
+  - *Disown the vanity metric:* "You don't need more followers. You need more leads." (FitPro CEO, 10+ variants, up to 169 days).
+  - *Low views, high revenue:* "My content barely gets any views… But in the last 30 days, we've done just shy of 300k in sales." (Bulletproof Entrepreneur).
+  - *A confession that flips the norm:* "I fired my DM setters." (RipDrip).
+  - *Call out the buyer's revenue:* "Are you a coach already doing 10, 20 or even 50K a month?" (Scale Your Coaching).
+- **Angles:** content is for buyers, not views; leads are already in the DMs and slipping through; one login instead of a stack of subscriptions (HighLevel's "SaaS detox").
+- **Formats:** founder to camera, 45–90s: contrarian line → proof on screen (low view counts next to the revenue) → mechanism → offer. HighLevel uses comedy skits instead; the coaching offers all use a straight founder monologue.
+- **Offers & CTAs:** mostly free trials, free groups or a low-ticket entry ($97) before a call. CTAs are `LEARN_MORE`, plus a free trial for the SaaS tools.
+- **Winner pattern:** the strongest advertisers run one landing page with many scripts. FitPro CEO has 10+ creatives on `/moreclients`, and RipDrip has 9 on one VSL page.
+- **For Maxed:** Bulletproof's low-views/high-revenue proof plus FitPro's "you don't need more followers" line, told in Maxed's understated voice. Founder to camera for about 45s: open with the article's data point (followers don't decide reach), show Maxed sorting posts by calls booked and cash collected, and close on "Get Started Free". It fits because the article already argues the first half, and Maxed is the answer to the second.
+
+**Draft hooks (Maxed voice: calm, direct; uses "in the DMs", "book calls", "leads slipping through"; avoids "CRM", "funnel", "conversion rate"):**
+1. "Your follower count stopped mattering a while ago. The only number that matters now is which posts book calls." *(FitPro frame)*
+2. "Some of my lowest-view posts booked the most calls. You can't see that from Instagram." *(Bulletproof frame. Only use it if Marcelo's own numbers back it up.)*
+3. "There's money sitting in your DMs right now. Most of it's slipping through." *(RipDrip / Brand-doc frame, from the "30,000 people in the DMs" customer quote)*
+
+### Ads
+| Ad | Days | Hook | Angle | Format | Offer / CTA |
+|---|---|---|---|---|---|
+| [Bulletproof Entrepreneur](https://app.foreplay.co/discovery?ad=XZYZB2LQ0JhtpFJwekRS) | 49, live | "My content barely gets any views 597 views 717 835… But in the last 30 days, we've done just shy of 300k in sales" | Content exists to pre-sell buyers, not to get views | Founder to camera; view counts on screen → revenue → mechanism → $97 product | $97 course, money-back / LEARN_MORE |
+| [FitPro CEO](https://app.foreplay.co/discovery?ad=mwmTedacrIBIglo0f0Vw) | 169, live (10+ variants, 117–169 days) | Copy: "You don't need more followers. You need more leads." | Followers aren't the goal; a lead system is | Many scripts (testimonials, plaque, tips) on one page and one caption | Call / LEARN_MORE |
+| [RipDrip](https://app.foreplay.co/discovery?ad=uhRIeDxwm7quhzj74mwJ) | 56, live (9 variants) | "I fired my DM setters." | AI handles inbound DMs at scale | Confession → reveal → how it works → named results | VSL → call / LEARN_MORE |
+| [HighLevel](https://app.foreplay.co/discovery?ad=lojQwdkociETuNRHv2YA) | 51 | "Business owners, ready to sweat off your SaaS?" | Too many subscriptions; one platform | Fitness-infomercial parody skit | $97/mo / trial |
+| [HighLevel](https://app.foreplay.co/discovery?ad=7ZCkHHQkQbGPudcLJrqQ) | 55 | "Honest question, how fast do you reply when someone fills out your form?" | Slow replies lose leads | Question → stakes → product demo → trial | 14-day free trial |
+| [Scale Your Coaching](https://app.foreplay.co/discovery?ad=0z61O9Bez2Jr7FM6AUgD) | 43, live (3 variants) | "Are you a coach already doing 10, 20 or even 50K a month?" | People take longer to buy; nurture faster | Revenue callout → founder credibility → free training | Free Skool group / LEARN_MORE |
+
+**Notes:** HighLevel has no ads live right now (29 indexed). Stan Store wasn't findable by name in Foreplay (the search for "Stan" only returns other brands); look it up by domain next time.

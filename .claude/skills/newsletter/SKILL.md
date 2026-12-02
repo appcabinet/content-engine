@@ -24,8 +24,8 @@ Take an `article.md`, pour it into the `newsletter-v2` template, and broadcast i
    - **Preview text**: one line, under ~90 characters, from the article's sharpest hook. Not the subject again.
    - **CTA card** as `cta.md` in the scratchpad: line 1 is the title with the green part in `**bold**`, then 2–3 short lines bridging the article's idea to Maxed, then the button as `[Text](url)`. Default button: `[Book a funnel audit →](https://maxed.vip/team/demo-call)`.
 4. **Fetch the template**: `get-tiptap-json-content` (template, `newsletter-v2`, `include_schema: false`). A large result is saved to a tool-results file; if it comes back inline, write the JSON to the scratchpad.
-5. **Build**: `python3 -I .claude/skills/newsletter/build.py <template json> <article.md> <cta.md> <video folder>/newsletter.json`. It keeps the theme, header, footer and sign-off, and swaps the body for greeting, article and CTA.
-6. **Create the draft**: `create-broadcast` (name = folder slug, `# Title` as subject, General segment, from, `text` = the article as plain text). Then `compose-broadcast` with `newsletter.json` as `content`. Composing clears the preview text, so set it last with `update-broadcast`.
+5. **Build**: `python3 -I .claude/skills/newsletter/build.py <template json> <article.md> <cta.md> <scratchpad>/newsletter.json`. Nothing is stored in the content folder; Resend holds the email. It keeps the theme, header, footer and sign-off, and swaps the body for greeting, article and CTA.
+6. **Create the draft**: `create-broadcast` (name = folder slug, `# Title` as subject, General segment, from, `text` = the article as plain text). Then `compose-broadcast` with the built JSON as `content`. Composing clears the preview text, so set it last with `update-broadcast`. Add the broadcast ID and link to the folder's `data.md` (create it if missing).
 7. **Render + review**: the API can't send content it composed until it's been opened in the dashboard (422 "not rendered"). Give Marcelo the broadcast link. He opens it, looks it over, and can send himself a test from there.
 8. **Confirm, then send.** Show subject, preview text, audience, CTA, and send time. Once he's opened it and said go: `send-broadcast`, with `scheduledAt` (ISO 8601 with offset) if it's for later. Report the broadcast ID and time.
 
@@ -43,13 +43,13 @@ Take an `article.md`, pour it into the `newsletter-v2` template, and broadcast i
 | Lists | `orderedList` / `bulletList` |
 | `**bold**`, `*italic*`, `[link](url)` | Marks (links take the theme's Link style: green, underlined) |
 
-The template also has a **numbered title** block (green square + title). Use it for step-by-step or listicle articles by editing `newsletter.json`; plain `##` sections stay `h2`.
+The template also has a **numbered title** block (green square + title). Use it for step-by-step or listicle articles by editing the built JSON before composing; plain `##` sections stay `h2`.
 
 Images: absolute public URLs only. Local `library/` paths don't work in email; flag and ask. Don't rewrite his words. The article is the newsletter.
 
 ## Design changes
 
-A lasting change goes into `newsletter-v2` itself: `get-tiptap-json-content` → edit → `compose-template`, then Marcelo opens it in the dashboard to render it. Theme-wide rules (blockquote, h2, mobile padding) live in `globalContent.data.css`; link colour lives in the `link` theme panel. Resend writes inline margins on some nodes (h2 gets `margin:0`), so spacing that must win goes on the node's own `style` attr. The body cell carries the `body-cell` class, which `build.py` uses to find it; keep it. A one-off change goes in that issue's `newsletter.json` only. Say which one you did.
+A lasting change goes into `newsletter-v2` itself: `get-tiptap-json-content` → edit → `compose-template`, then Marcelo opens it in the dashboard to render it. Theme-wide rules (blockquote, h2, mobile padding) live in `globalContent.data.css`; link colour lives in the `link` theme panel. Resend writes inline margins on some nodes (h2 gets `margin:0`), so spacing that must win goes on the node's own `style` attr. The body cell carries the `body-cell` class, which `build.py` uses to find it; keep it. A one-off change goes in that issue's built JSON only, or straight into the broadcast in the Resend dashboard. Say which one you did.
 
 ## Gotchas
 

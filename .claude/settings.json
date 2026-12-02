@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__eden__eden_search_social_content",
+      "mcp__eden__eden_read_social_post",
+      "mcp__eden__eden_study_top_titles",
+      "mcp__eden__eden_study_top_carousels",
+      "mcp__eden__eden_analyze_creator",
+      "mcp__eden__eden_resolve_creator",
+      "mcp__eden__eden_search_creators",
+      "mcp__eden__eden_list_workspaces",
+      "Bash(.claude/skills/social-search/scripts/sync.sh)",
+      "mcp__claude_ai_Foreplay__search_discovery_ads",
+      "mcp__claude_ai_Foreplay__search_discovery_brands",
+      "mcp__claude_ai_Foreplay__discover_brands_by_ads",
+      "mcp__claude_ai_Foreplay__get_ads_by_brand_ids",
+      "mcp__claude_ai_Foreplay__get_ad_by_id",
+      "mcp__claude_ai_Foreplay__get_group_duplicates_by_ad_id",
+      "mcp__claude_ai_Foreplay__get_swipefile_ads",
+      "mcp__claude_ai_Foreplay__get_boards",
+      "mcp__claude_ai_Foreplay__get_board_ads",
+      "mcp__claude_ai_Foreplay__get_spyder_brands",
+      "mcp__claude_ai_Foreplay__get_spyder_brand_ads",
+      "mcp__claude_ai_Foreplay__saved_context",
+      "mcp__claude_ai_Foreplay__get_user_usage",
+      "mcp__claude_ai_Foreplay__display_ad_results"
+    ]
+  }
+}

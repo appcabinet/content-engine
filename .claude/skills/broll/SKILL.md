@@ -45,11 +45,11 @@ Propose picks as a short table: line → clip id → why. Don't pull until Marce
 
 ## 3. Pull
 
-HyperFrames wants media inside the video's folder, so pulled clips are copied into `content/{mm-yy}/{video}/library/broll/`. Use an APFS clone, which is instant and takes no extra disk space:
+HyperFrames wants media inside the video's folder, so pulled clips are copied into `content/{mm-yyyy}/{title}/library/broll/`. Use an APFS clone, which is instant and takes no extra disk space:
 
 ```bash
-mkdir -p content/{mm-yy}/{video}/library/broll
-cp -c broll/{category}/clip.mp4 content/{mm-yy}/{video}/library/broll/
+mkdir -p content/{mm-yyyy}/{title}/library/broll
+cp -c broll/{category}/clip.mp4 content/{mm-yyyy}/{title}/library/broll/
 ```
 
 Keep the original filename. Then add a line per clip to the video's `research.md` under a `## B-roll` heading: filename, catalog id, and the credit if it has one.
