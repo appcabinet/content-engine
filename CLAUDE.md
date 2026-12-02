@@ -4,6 +4,7 @@
 
 ```
 /images                          # git-ignored; global reference images (artists; /design for design refs)
+/broll                           # git-ignored; global video b-roll library, indexed in catalog.json (broll skill)
 /content                         # all content we create
   /{mm-yy}                       # month-year, e.g. 11-26
     /{video-title}               # one folder per video
@@ -13,11 +14,19 @@
       script.md                  # a script we generate from research + ideation
       research.md                # all research for the video, incl. image credits
       brief.md                   # optional for now
+      words.json                 # word-level timestamps from transcribing the raw footage
+      edl.json                   # the chosen takes: source, in, out, why
+      /edit                      # HyperFrames project: the edit itself, as HTML
+      /exports                   # rendered videos
       /library                   # git-ignored; every asset for this video
+        /raw                     # camera footage
+        /proxies                 # H.264 1080p copies for editing
         /images                  # images pulled via the image-search skill
+        /broll                   # clips pulled from /broll via the broll skill
+        /motion                  # rendered Remotion graphics
 /motion                          # Remotion project for motion graphics
   /src                           # compositions, registered in src/Root.tsx
-/.claude/skills                  # project skills (idea, marcelo-brand, image-search, motion-graphics, remotion-*)
+/.claude/skills                  # project skills (idea, marcelo-brand, marcelo-writing, copywriter, image-search, motion-graphics, launch, newsletter, broll, hyperframes-*, media-use, remotion-*, resend-*)
 ```
 
 ## Ideas
@@ -35,10 +44,10 @@ A video folder has one or both of these. They are different things; don't mix th
 - After the image search, insert each image directly below the chunk it illustrates, as a Markdown image:
   `![Artist, Title (Year)](library/images/file.jpg)`
   This renders inline in Markdown preview, so it's clear exactly what goes where.
-- Under each image, add a 2–4 sentence caption as a blockquote (`> ...`). Write it as an aside in the style of the historical sidebars in a Robert Greene book: the era, the story behind the painting, its motifs, and the idea the artist was communicating. Let it resonate with the concept rather than explain the link. It should be tasteful, a little philosophical, and historically accurate. Transcript + images + captions will later be turned into standalone articles.
+- Under each image, add a blockquote. Its first line is the image's filename in code style, so it's visible and searchable in Markdown preview (`` > `friedrich_stages-of-life_1835.jpg` ``), then a blank `>` line, then a 2–4 sentence caption. Write it as an aside in the style of the historical sidebars in a Robert Greene book: the era, the story behind the painting, its motifs, and the idea the artist was communicating. Let it resonate with the concept rather than explain the link. It should be tasteful, a little philosophical, and historically accurate. Transcript + images + captions will later be turned into standalone articles.
 
 **`script.md`**: a script we generate together from research and ideation, to be said on camera.
-- Written in Marcelo's voice (use the `marcelo-brand` skill).
+- Written in Marcelo's voice (use the `marcelo-writing` skill).
 - No image search at this stage. Images come later, once there is a transcript of what was delivered.
 
 ## Motion graphics
@@ -47,12 +56,18 @@ A video folder has one or both of these. They are different things; don't mix th
 - How anything we design looks lives in `marcelo-brand/references/design.md` (taken from Marcelo's website). Painting art direction lives in `paintings.md`.
 - Finished graphics render to the video's `library/motion/`. View them there; `npm run dev` in `motion/` is only for editing.
 
-**Where things live:** reference files hold taste, and skills hold workflow. `marcelo-brand` is who Marcelo is and how things look. `image-search` and `motion-graphics` are the workflows that read it. The `remotion-*` skills are tooling.
+## Editing
+
+Videos are edited with HyperFrames: `edit/` is an HTML project where each clip, image, graphic and caption is an element with a start, duration, trim and track. `npx hyperframes preview` opens the browser editor on it (edits save back to the HTML); `npx hyperframes render` renders it. Read the `hyperframes` skill before touching an edit. Remotion graphics, paintings, and b-roll are all layers placed in it.
+- B-roll lives in `/broll`; find and pull it with the `broll` skill.
+- Media must sit inside the video's folder, so pull assets with `cp -c` (an APFS clone: instant, no extra disk).
+
+**Where things live:** reference files hold taste, and skills hold workflow. `marcelo-brand` is who Marcelo is and how things look; `marcelo-writing` is how he writes, and `copywriter` writes in that voice and scores the result against a rubric. `image-search` and `motion-graphics` are the workflows that read it. `newsletter` broadcasts an article to the email list via the Resend MCP. The `remotion-*` and `resend*` skills are tooling.
 
 ## Conventions
 
 - New videos go in `content/{mm-yy}/{video-title}/` using the current month and year. Series go in `content/{mm-yy}/{series}/{part-n-title}/`.
 - `research.md` holds everything researched for the video: notes, sources, and a credit line for every image in `library/images/`.
 - `library/` is the video's asset workspace (images, video, audio). Any `library/` directory is git-ignored, so the text files can be pushed without assets.
-- Nothing in `/images` or any `library/` is committed.
+- Nothing in `/images`, `/broll`, or any `library/` is committed.
 - Skills live in this project's `.claude/skills/`, never in the global `~/.claude/skills/`.

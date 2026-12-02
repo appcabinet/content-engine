@@ -96,11 +96,7 @@ Open, release, and create. Build a life that is profoundly aligned with your val
 
 ### My Voice
 
-Direct, calm, curious, opinionated, expressive, short, declarative, grounded, slightly poetic.
-
-**Preferred vocabulary:** Operator, aligned, root cause, open, release, create, useful, system, care.
-
-**Rejected vocabulary:** 10x, hacks, dominate, secret.
+Lives in the `marcelo-writing` skill.
 
 ## My Passion
 

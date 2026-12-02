@@ -111,7 +111,7 @@ Use paths relative to the transcript (`library/images/...`) so they render in Ma
 
 ### Caption every image
 
-Under each image, add a 2–4 sentence caption as a blockquote. It's an aside, like the historical sidebars in a Robert Greene book, not a footnote explaining the connection. Cover some of:
+Under each image, add a blockquote. Its first line is the filename in code style (Markdown preview hides the image path, so this is how Marcelo finds the file), then a blank `>` line, then a 2–4 sentence caption. It's an aside, like the historical sidebars in a Robert Greene book, not a footnote explaining the connection. Cover some of:
 
 - the era and the circumstances it was painted in (the artist's life, a historical event, who bought it)
 - the story or myth it depicts, and the motifs running through it
@@ -122,6 +122,8 @@ End on a line that resonates with what Marcelo is discussing, without spelling o
 ```markdown
 ![Julius von Leypold, Wanderer in the Storm (1835)](library/images/leypold_wanderer-in-the-storm_1835.jpg)
 
+> `leypold_wanderer-in-the-storm_1835.jpg`
+>
 > Julius von Leypold worked in Dresden in the 1830s, in the circle of Friedrich and the Norwegian painter J.C. Dahl. His wanderer leans into the wind past a wayside shrine and a crumbling wall, under bare trees bent by the storm. There's no companion and no shelter in sight. The Romantics knew this figure well: the man who has to cross the open ground alone.
 ```
 

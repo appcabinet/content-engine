@@ -1,0 +1,12 @@
+{
+  "source": "exports/photographer-0-10k-full.mp4",
+  "output": "exports/intro-hook.mp4",
+  "note": "Intro hook: one continuous take of the sales script, cut on '...which resulted in' right before the $500K pipeline number, then the $0 → $10K/month title card. Cuts sit on real audio gaps, not Whisper word times (they drift ~0.2 s). Camera cropped from the picture-in-picture (crop=1168:657:4:1502 at 4K).",
+  "cuts": [
+    { "id": "pitch-a", "in": 1443.70, "out": 1456.45, "says": "It's $1,500. Ooh, that sounds like a lot. I'll say, look, past three to four businesses that I worked with, I generated 30 to 50 media assets for each business. The top performing media asset of those four businesses cracked 600,000 views.", "why": "The most value-dense stretch: the price, then the proof" },
+    { "id": "pitch-b", "in": 1458.62, "out": 1461.62, "says": "And we just drove 34 leads for the business, which resulted in", "why": "Cliffhanger: cut before 'a potential $500,000 in pipeline'" }
+  ],
+  "dropped": [
+    { "in": 1456.45, "out": 1458.62, "says": "And I just followed up with the business owner last week.", "why": "Only cut; hidden by a jump to a tighter frame" }
+  ]
+}

@@ -1,0 +1,27 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/source-sans-3.woff2") format("woff2"); font-weight: 200 900; }
+    @font-face { font-family: "Inconsolata"; src: url("assets/fonts/inconsolata.woff2") format("woff2"); font-weight: 200 900; }
+    #root { position: absolute; inset: 0; }
+    #tt-ground { position: absolute; inset: 0; background: #292929; }
+    #tt-block { position: absolute; left: 0; right: 0; top: 380px; text-align: center; }
+    #tt-kicker { font: 600 48px "Source Sans 3", sans-serif; color: #f5f5f5; opacity: 0.7; }
+    #tt-main { font: 700 156px/1.1 "Inconsolata", monospace; color: #f5f5f5; margin-top: 16px; letter-spacing: -0.02em; }
+    #tt-main span { display: inline-block; }
+    #tt-tenk { color: #ee7c2f; }
+  </style>
+  <div id="root" data-composition-id="title" data-width="1920" data-height="1080">
+    <!-- Black mode: the promise of the video, cut in right before the answer. -->
+    <div id="tt-ground" class="clip" data-start="0" data-duration="1.5"></div>
+    <div id="tt-block" class="clip" data-start="0" data-duration="1.5">
+      <div id="tt-kicker">How I'd take a photographer from</div>
+      <div id="tt-main"><span>$0</span> <span>→</span> <span id="tt-tenk">$10K</span><span>/month</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#tt-kicker", { opacity: 0, filter: "blur(6px)" }, { opacity: 0.7, filter: "blur(0px)", duration: 0.15 }, 0.02);
+    tl.fromTo("#tt-main span", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.07, ease: "power4.out" }, 0.12);
+    window.__timelines["title"] = tl;
+  </script>
+</template>

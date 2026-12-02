@@ -8,6 +8,8 @@ So I think, there's this crisis of masculinity that's something that Jordan Pete
 
 ![Caspar David Friedrich, The Stages of Life (1835)](library/images/friedrich_stages-of-life_1835.jpg)
 
+> `friedrich_stages-of-life_1835.jpg`
+>
 > Friedrich painted this around 1835, as his health was failing, on the shore near Greifswald where he was born. An old man, his back to us, walks toward a younger man and three children; out on the water, five ships sit at different distances from harbour, one for each figure. The nearest are coming home. Read this way, a life is a voyage, and each age is only a position on the same sea.
 
 And the book also Just creates a very incredible and accessible outline to understand, hey, like, here's all the ways that you're being a boy. It's expressed in, like, these XYZ patterns, and here's all the way, ways that you can actually instead become a man, and it's expressed in these XYZ patterns.
@@ -20,13 +22,33 @@ You have these primitive ideas of, like, what it means to be a man. So one examp
 
 So the hero is the boy's version of the warrior, and the hero's important because it has incredible generative capabilities, is a highly courageous person, and it confronts the unknown with a lu- with a lot of zeal and gall.
 
+![Gustave Moreau, Oedipus and the Sphinx (1864)](library/images/moreau_oedipus-and-the-sphinx_1864.jpg)
+
+> `moreau_oedipus-and-the-sphinx_1864.jpg`
+>
+> Gustave Moreau showed this painting at the Paris Salon of 1864, and it made his name almost overnight. On the road to Thebes, the young Oedipus meets the winged Sphinx, who devours every traveller who can't answer her riddle; the feet and hands of the men who failed lie at the bottom of the frame. She clings to his chest. He doesn't flinch. He holds his spear, meets her eyes, and answers. Every hero's story begins this way, with a boy who walks straight up to the unknown and refuses to look away.
+
 The problem is that the hero doesn't understand his limitations, whereas the warrior does. So once the boy, attempts to become the hero, he sheds his hero, kind of his primitive hero archetype, and sheds this and instead becomes a warrior. It's just a more evolved version of the hero that understands his limitations and uses his strength and aggression as a means of serving others as opposed to a way of only serving himself
 
 ![Viktor Vasnetsov, Knight at the Crossroads (1882)](library/images/vasnetsov_knight-at-the-crossroads_1882.jpg)
 
+> `vasnetsov_knight-at-the-crossroads_1882.jpg`
+>
 > Vasnetsov took this scene from the Russian byliny, the old folk epics of the bogatyr, the warrior-hero. The stone warns that whoever rides straight on will not come back alive; skulls and bones lie in the grass, and a raven circles. The knight doesn't charge. He stops, lowers his spear, and reads, and in that pause the hero starts to become a warrior.
 
 that's why the superhero stories are cool, but they're-- it's not Musashi. It's not, you know, these incredible, crazy powerful warriors that understand how to harness their aggression for good and for discipline and for the good of the country.
+
+![Utagawa Kuniyoshi, Miyamoto Musashi Attacking the Giant Whale (c. 1847–50)](library/images/kuniyoshi_musashi-attacking-the-giant-whale_1847.png)
+
+> `kuniyoshi_musashi-attacking-the-giant-whale_1847.png`
+>
+> Utagawa Kuniyoshi, the Edo printmaker of warriors and monsters, spread this scene across three sheets. A whale the size of an island rolls through the waves, and on its back, tiny against it, Musashi drives his sword in. The episode is legend, not history; the real Musashi wrote that he fought more than sixty duels and never lost. Kuniyoshi understood the point anyway: mastery is the small man who stays calm on the back of the enormous thing.
+
+![Utagawa Kuniyoshi, Miyamoto Musashi Killing a Giant Nue (mid-1840s)](library/images/kuniyoshi_musashi-killing-a-giant-nue.jpg)
+
+> `kuniyoshi_musashi-killing-a-giant-nue.jpg`
+>
+> This sheet comes from Kuniyoshi's series of heroes from Japanese legend, published in the mid-1840s. Musashi wrestles a monstrous beast in the mountains, his weapon braced against its jaws and his whole body wound around it. Yet his face is almost calm. Near the end of his life, in *The Book of Five Rings*, Musashi wrote that a warrior's spirit in battle should be no different from his spirit on an ordinary day.
 
 ## Patriarchy as the immature masculine
 
@@ -36,10 +58,18 @@ Um, interesting. Um, incorrect obviously from the radical feminist view, but we'
 
 " It is the expression of boy psychology and in part the shadow or the crazy side of masculinity. It expresses the stunted masculine fixated at immature levels. Patriarchy, in our view, is an attack on masculinity in its fullness as well as femininity in its fullness. Those caught up with structures and dynamics of patriarchy seek to dominate not only women, but men as well.
 
+![William Blake, Nebuchadnezzar (1795–c. 1805)](library/images/blake_nebuchadnezzar_1795.jpg)
+
+> `blake_nebuchadnezzar_1795.jpg`
+>
+> Blake printed this image in 1795 and finished it by hand in ink and watercolour about ten years later; this impression is at Tate. In the Book of Daniel, Nebuchadnezzar, king of Babylon, boasts over the great city he has built and is struck down that same hour: driven out to eat grass like an ox, his hair grown like eagles' feathers, his nails like birds' claws. Blake shows the most powerful man on earth on all fours, eyes wide with terror. Power that never grew up doesn't disappear when it breaks. It goes feral.
+
 Patriarchy is based on fear, the boy's fear, the immature masculine's fear of women to be sure, but also fear of men. Boys fear women, they also fear real men."
 
 ![Rembrandt, Saul and David (c. 1655–60)](library/images/rembrandt_saul-and-david_1660.jpg)
 
+> `rembrandt_saul-and-david_1660.jpg`
+>
 > In the Book of Samuel, King Saul is tormented by an evil spirit, and the young shepherd David is brought to calm him with the harp. Soon Saul will hurl his spear at the boy, out of jealousy of the man David is becoming. Rembrandt shows the king at the edge of that moment, wiping a tear with the curtain and still holding the spear. Here is a crown resting on fear.
 
 What an incredible start to the book. This is like the first page or two, which is like, you know, incredible. And the idea that like we, we should be against the, the patriarch in the sense that
@@ -70,6 +100,8 @@ What this means on a deep level is that so-and-so is not experiencing and cannot
 
 ![Caspar David Friedrich, The Sea of Ice (1823–24)](library/images/friedrich_sea-of-ice_1824.jpg)
 
+> `friedrich_sea-of-ice_1824.jpg`
+>
 > Friedrich painted *The Sea of Ice* after the Arctic expeditions of the early 1820s caught Europe's imagination, and after studying the ice breaking up on the Elbe near Dresden. Slabs of ice rise like a monument, and only slowly do you notice the stern of a crushed ship among them. The painting found no buyer in his lifetime. It shows a structure that has come apart, and something that tried to pass through and couldn't.
 
 A man who cannot get it together is a man who probably has not had the opportunity to undergo ritual initiation into the deep structures of manhood.
@@ -86,6 +118,8 @@ The chief booms out, "Tommy, your time has come to die." Everyone seems profound
 
 ![Caspar David Friedrich, The Abbey in the Oakwood (1809–10)](library/images/friedrich_abbey-in-the-oakwood_1810.jpg)
 
+> `friedrich_abbey-in-the-oakwood_1810.jpg`
+>
 > First shown in Berlin in 1810 beside *The Monk by the Sea*, this painting was bought by the Prussian royal family, reportedly at the urging of the fifteen-year-old crown prince. Monks carry a coffin through the gate of a ruined Gothic abbey, past an open grave, under a winter sky that brightens above the dark. Friedrich painted it during the French occupation of Germany. The procession goes into death, and the light waits beyond it.
 
 Then we see a firelit nighttime scene in which Tommy is seemingly tortured by the older men in the tribe, and forced into the forest vines.
@@ -96,6 +130,8 @@ And with that, he is given his first spiritual experience, induced by a drug blo
 
 ![Caspar David Friedrich, Morning in the Riesengebirge (1810–11)](library/images/friedrich_morning-in-the-riesengebirge_1811.jpg)
 
+> `friedrich_morning-in-the-riesengebirge_1811.jpg`
+>
 > In the summer of 1810 Friedrich hiked the Riesengebirge, the Giant Mountains on the Bohemian border, and came back with this painting. King Frederick William III bought it the following year. Ridge after ridge dissolves into dawn mist, and on the nearest summit stands a small cross. It is the view from above: the whole world laid out at once, seen after the climb.
 
 Then he is allowed to marry. Tommy is man, and as he takes on a man's responsibility and identity, he is moved firft in- first into the position of a brave in the tribe, and then into the position of chief. So this wonderful concept of, you know, these ritual passages that would allow us to transition from boyhood into manhood.
@@ -112,6 +148,8 @@ Think of it like a forest where you're burning parts of the for-forest, right? T
 
 ![J.M.W. Turner, The Burning of the Houses of Lords and Commons (1834–35)](library/images/turner_burning-of-the-houses-of-lords-and-commons_1834.jpg)
 
+> `turner_burning-of-the-houses-of-lords-and-commons_1834.jpg`
+>
 > On the night of 16 October 1834, Turner joined the crowds along the Thames to watch the medieval Palace of Westminster burn, sketching as he went. He painted the fire twice, and in both versions the flames are less a disaster than a spectacle of light. From the ashes rose the Gothic Revival Parliament that stands today. Some structures must burn before the true one can be built.
 
 You know, a lot of people, you know, who go on their mushroom trips, and I love mushrooms myself, sometimes you burn too much of the forest, and it can be hard to come back or it just takes a long time.
@@ -124,6 +162,8 @@ The crisis in mature masculinity is very much upon us. Lacking adequate models o
 
 ![Julius von Leypold, Wanderer in the Storm (1835)](library/images/leypold_wanderer-in-the-storm_1835.jpg)
 
+> `leypold_wanderer-in-the-storm_1835.jpg`
+>
 > Julius von Leypold worked in Dresden in the 1830s, in the circle of Friedrich and the Norwegian painter J.C. Dahl. His wanderer leans into the wind past a wayside shrine and a crumbling wall, under bare trees bent by the storm. There's no companion and no shelter in sight. The Romantics knew this figure well: the man who has to cross the open ground alone.
 
 I don't know if you guys knew this, but back in the 1800s, you know, one in four or five men were a part of a club, and they were men's clubs.
@@ -134,6 +174,8 @@ And whenever one of these men fell off a ladder or got hurt or had to undergo so
 
 ![Rembrandt, Syndics of the Drapers' Guild (1662)](library/images/rembrandt_syndics-of-the-drapers-guild_1662.jpg)
 
+> `rembrandt_syndics-of-the-drapers-guild_1662.jpg`
+>
 > These are the *staalmeesters*, five men elected each year to judge the quality of dyed cloth for Amsterdam's drapers' guild, with their servant standing behind them. Guilds like theirs were brotherhoods as much as trade bodies, with common funds that cared for sick members and their widows. Rembrandt painted it in 1662, long after his own bankruptcy, and it was his last great group portrait. The men look up as if we've just walked into their meeting.
 
 Some of these male clubs are still operating as insurance companies today, which is incredible. But they originally started as, you know, men's, men's clubs where only men were allowed. Unfortunately, leading into the 1900s, a lot of women wanted to start joining these clubs. The men said no, and then a lot of the women filed lawsuits.
@@ -174,6 +216,8 @@ Next, we have the magician, who is the precocious child. Precocious meaning inte
 
 ![Rembrandt, Philosopher in Meditation (1632)](library/images/rembrandt_philosopher-in-meditation_1632.jpg)
 
+> `rembrandt_philosopher-in-meditation_1632.jpg`
+>
 > Rembrandt painted this at twenty-six, newly arrived in Amsterdam. The title was given later, and some scholars think the old man is the blind Tobit. A spiral staircase winds up into darkness, one light comes through the window, and another glows at the hearth where a woman tends the fire. It's an image of the inner life: knowledge found in stillness, in a room most people never enter.
 
 The magician, when realized, is the magician, obviously, and the active shadow archetype is the detached manipulator. This is psychopathic. And the passive, shadow archetype is the denying innocent one.
@@ -184,6 +228,8 @@ So the lover is the Oedipal child. So this is the, the passionate sort of, kinda
 
 ![Jean-Baptiste-Camille Corot, Orpheus Leading Eurydice from the Underworld (1861)](library/images/corot_orpheus-leading-eurydice_1861.jpg)
 
+> `corot_orpheus-leading-eurydice_1861.jpg`
+>
 > Orpheus, the poet whose music could move stones, went down to the underworld for his dead wife, Eurydice, and was allowed to lead her out on one condition: he must not look back. He looked back, and lost her. Corot paints the moment before, the lyre raised as he pulls her toward the light through a silver, dreamlike wood. It is love at its most fragile, when the desire to see is the very thing that undoes it.
 
 So then this ascends into the lover, and you have the addicted lover, and then the impotent lover. And the- We, we need to cover the lover as well because a lot of men struggle with, desire . And once you realize that there is this primitive boy psychology thing that's happening inside of you, you start to, like, sort of correct it and approach it in this, like, healthier, more masculine way.

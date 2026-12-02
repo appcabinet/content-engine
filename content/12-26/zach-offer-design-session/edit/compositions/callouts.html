@@ -1,0 +1,44 @@
+<template>
+  <style>
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/source-sans-3.woff2") format("woff2"); font-weight: 200 900; }
+    @font-face { font-family: "Inconsolata"; src: url("assets/fonts/inconsolata.woff2") format("woff2"); font-weight: 200 900; }
+    #root { position: absolute; inset: 0; }
+    /* No cards: text sits on the footage with a soft shadow, in the lower third over the desk. */
+    .co {
+      position: absolute; left: 0; right: 0; bottom: 110px; text-align: center;
+      color: #f5f5f5; text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45), 0 6px 28px rgba(0, 0, 0, 0.5);
+    }
+    .co-num { font: 700 132px/1 "Inconsolata", monospace; color: #ee7c2f; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+    .co-word { font: 700 72px/1 "Source Sans 3", sans-serif; margin-left: 20px; }
+  </style>
+  <div id="root" data-composition-id="callouts" data-width="1920" data-height="1080">
+    <!-- Times match the words in words.json; see edl.json for the source cut. -->
+    <div id="co-price" class="co clip" data-start="0.2" data-duration="2.2"><span class="co-num">$1,500</span></div>
+    <div id="co-assets" class="co clip" data-start="6.15" data-duration="2.45"><span class="co-num">30–50</span><span class="co-word">media assets</span></div>
+    <div id="co-views" class="co clip" data-start="11.4" data-duration="1.35"><span id="co-views-num" class="co-num">0</span><span class="co-word">views</span></div>
+    <div id="co-leads" class="co clip" data-start="13.3" data-duration="2.45"><span id="co-leads-num" class="co-num">0</span><span class="co-word">leads</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const arrive = (sel, t) =>
+      tl.fromTo(sel, { opacity: 0, y: 16, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, t);
+    const leave = (sel, t) => tl.to(sel, { opacity: 0, filter: "blur(6px)", duration: 0.18, ease: "power2.in" }, t);
+    const count = (sel, to, t, d) => {
+      const n = { v: 0 };
+      tl.fromTo(n, { v: 0 }, {
+        v: to, duration: d, ease: "power3.out",
+        onUpdate: () => { document.querySelector(sel).textContent = Math.round(n.v).toLocaleString("en-US"); },
+      }, t);
+    };
+    arrive("#co-price", 0.2);
+    leave("#co-price", 2.2);
+    arrive("#co-assets", 6.15);
+    leave("#co-assets", 8.4);
+    arrive("#co-views", 11.4);
+    count("#co-views-num", 600000, 11.4, 0.9);
+    // Holds through the hidden cut, then hands over to the leads.
+    arrive("#co-leads", 13.3);
+    count("#co-leads-num", 34, 13.3, 0.6);
+    window.__timelines["callouts"] = tl;
+  </script>
+</template>

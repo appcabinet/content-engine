@@ -42,7 +42,6 @@ Use the `remotion-*` skills (`remotion-markup` and `remotion-interactivity` for 
 - One-off scenes go in `motion/src/{video}/`.
 - Register each graphic in `motion/src/Root.tsx` inside a `<Folder>` named after the video, in transcript order, with ids like `{video}-01-{idea}`.
 - `motion/src/design-system/` holds sample compositions of the system. Look at them before inventing something new.
-- `motion/src/kwml-part-1/` is frozen in the old style, with its own `legacy/` theme. Don't use it as a model.
 
 ## 6. Motion
 

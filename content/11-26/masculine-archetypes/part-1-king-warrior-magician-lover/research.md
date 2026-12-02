@@ -19,27 +19,9 @@ All files live in `library/images/`. All are public domain: every artist died mo
 | rembrandt_syndics-of-the-drapers-guild_1662.jpg | Rembrandt van Rijn | Syndics of the Drapers' Guild | 1662 | Rijksmuseum, Amsterdam | Public domain | [Wikipedia](https://en.wikipedia.org/wiki/Syndics_of_the_Drapers%27_Guild) | Men's clubs and mutual aid in the 1800s. A guild was exactly that kind of men's institution. |
 | rembrandt_philosopher-in-meditation_1632.jpg | Rembrandt van Rijn | Philosopher in Meditation | 1632 | Louvre, Paris | Public domain | [Wikipedia](https://en.wikipedia.org/wiki/Philosopher_in_Meditation) | The Magician: inner knowledge, the precocious child grown into wisdom. Low-res (1013px). |
 | corot_orpheus-leading-eurydice_1861.jpg | Jean-Baptiste-Camille Corot | Orpheus Leading Eurydice from the Underworld | 1861 | Museum of Fine Arts, Houston | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Jean-Baptiste-Camille_Corot_-_Orpheus_Leading_Eurydice_from_the_Underworld_-_Google_Art_Project.jpg) | The Lover: desire, and leading love out of darkness. |
-
-### People (for motion graphics)
-
-| File | Person | Description | Date | Credit | License | Source | Use for |
-|---|---|---|---|---|---|---|---|
-| peterson_portrait-3x4_2018.jpg | Jordan Peterson | Photo by Gage Skidmore, cropped | 2018 | Gage Skidmore, via Wikimedia Commons | CC BY-SA 2.0 (credit required) | [Wikipedia](https://en.wikipedia.org/wiki/Jordan_Peterson) | Intro: "there's this crisis of masculinity that Jordan Peterson was trying to address". |
-| musashi_self-portrait_c1640.jpg | Miyamoto Musashi | Self-portrait, ink and colour on paper | c. 1640 | Shimada Museum of Art, Kumamoto | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Miyamoto_Musashi_Self-Portrait.jpg) | "it's not Musashi… warriors that understand how to harness their aggression". |
-
-## Motion graphics
-
-Rendered to `library/motion/` (git-ignored). Source in `motion/src/` (folder `kwml-part-1` in Studio). Each graphic goes under the line quoted.
-
-| File | Graphic | Goes under |
-|---|---|---|
-| kwml1-01-peterson.mp4 | Peterson portrait in an orange ring, "Crisis of masculinity" | "there's this crisis of masculinity that Jordan Peterson was trying to address" |
-| kwml1-02-hero-to-warrior.mp4 | Orange "Hero" core ripples outward without end; a navy limit draws around it, the ripples are contained, and it becomes "Warrior" | "The problem is that the hero doesn't understand his limitations, whereas the warrior does." |
-| kwml1-03-musashi.mp4 | Musashi's self-portrait in an arch, his name beneath | "it's not Musashi" |
-| kwml1-04-patriarchy-is-fear.mp4 | A solid navy circle, "Patriarchy", opens into a hollow shell with a small orange core, "Fear" | "Patriarchy is based on fear" |
-| kwml1-05-fragmented.mp4 | A whole ring breaks into arcs that drift apart, "Fragmented" | "He is fragmented. Various parts of his personality are split off from each other" |
-| kwml1-06-boy-dies-man-born.mp4 | The boy dot walks to a threshold and vanishes; on the far side the man appears, ringed | "The boy is dead and the man is born." |
-| kwml1-07-ego-death.mp4 | A row of trees; the middle burns orange and falls; new growth returns; the rest stands | "you don't wanna burn too much of the forest" |
-| kwml1-08-boys-pretending.mp4 | Same shell as 04: "Man" opens to reveal "Wounded boy" | "the vulnerability of the wounded boy" |
-| kwml1-09-four-archetypes.mp4 | Boy → Man map: Divine child → King, Hero → Warrior, Precocious child → Magician, Oedipal child → Lover | "these are the four archetypes contained within every man" |
-| kwml1-10 to kwml1-17 | One triangle per archetype: fullness at the top, active and passive shadow at the corners (Divine child, King, Hero, Warrior, Precocious child, Magician, Oedipal child, Lover) | Each where Marcelo names that archetype's shadows in "The four archetypes" |
+| moreau_oedipus-and-the-sphinx_1864.jpg | Gustave Moreau | Oedipus and the Sphinx | 1864 | The Metropolitan Museum of Art | Public domain (Met Open Access) | [Met](https://www.metmuseum.org/art/collection/search/437153) | The hero: "it confronts the unknown with a lot of zeal and gall". The young hero facing the Sphinx. |
+| vasnetsov_bogatyrs_1898.jpg | Viktor Vasnetsov | Bogatyrs (Three Heroes) | 1881–98 | Tretyakov Gallery, Moscow | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Viktor_Vasnetsov_-_%D0%91%D0%BE%D0%B3%D0%B0%D1%82%D1%8B%D1%80%D0%B8_-_Google_Art_Project.jpg) | Alternate for hero vs. warrior: three seasoned heroes on watch at the border. Not placed in the transcript. |
+| kuniyoshi_musashi-attacking-the-giant-whale_1847.png | Utagawa Kuniyoshi | Miyamoto Musashi Attacking the Giant Whale (triptych) | c. 1847–50 | Woodblock print | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Miyamoto-Musashi-Attacking-Giant-Whale-Utagawa-Kuniyoshi.png) | "it's not Musashi": the warrior who masters the enormous thing. |
+| kuniyoshi_musashi-killing-a-giant-nue.jpg | Utagawa Kuniyoshi | Miyamoto Musashi Killing a Giant Nue | mid-1840s | Woodblock print | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Miyamoto_Musashi_killing_a_giant_nue.jpg) | "it's not Musashi": second option, vertical. |
+| blake_nebuchadnezzar_1795.jpg | William Blake | Nebuchadnezzar | 1795–c. 1805 | Tate, London | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:William_Blake_-_Nebuchadnezzar_(Tate_Britain).jpg) | "the shadow or the crazy side of masculinity… the stunted masculine". The king gone mad. |
+| fuseli_the-nightmare_1781.jpg | Henry Fuseli | The Nightmare | 1781 | Detroit Institute of Arts | Public domain | [Wikipedia](https://en.wikipedia.org/wiki/The_Nightmare) | Alternate for the shadow: the classic Jungian image of the unconscious. Not placed in the transcript. |

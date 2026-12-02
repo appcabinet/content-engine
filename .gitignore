@@ -1,7 +1,15 @@
 images/
+/broll/
 .DS_Store
 .env
 **/library/
+**/exports/
+
+# HyperFrames: media, caches and renders inside each video's edit/
+**/edit/assets/clips/
+**/edit/.hyperframes/
+**/edit/renders/
+**/edit/node_modules/
 
 # Remotion assets (portraits etc.); originals live in each video's library/
 motion/public/
