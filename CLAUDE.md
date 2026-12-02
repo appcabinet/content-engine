@@ -15,11 +15,11 @@
       script.md                  # a script we generate from research + ideation
       research.md                # all research for the video, incl. image credits
       brief.md                   # optional for now
-      words.json                 # word-level timestamps from transcribing the raw footage
-      edl.json                   # the chosen takes: source, in, out, why
       /channels                  # derivatives of this piece (repurpose skill)
         x.md, linkedin.md, reels.md, ads.md   # 10 each
       /edit                      # HyperFrames project: the edit itself, as HTML
+        words.json               # word-level timestamps from transcribing the raw footage
+        edl.json                 # the chosen takes: source, in, out, why
       /exports                   # rendered videos
       /library                   # git-ignored; every asset for this video
         /raw                     # camera footage
@@ -69,6 +69,7 @@ Everything stays local until we agree to move a piece forward. Small posts can g
 ## Editing
 
 Videos are edited with HyperFrames: `edit/` is an HTML project where each clip, image, graphic and caption is an element with a start, duration, trim and track. `npx hyperframes preview` opens the browser editor on it (edits save back to the HTML); `npx hyperframes render` renders it. Read the `hyperframes` skill before touching an edit. Remotion graphics, paintings, and b-roll are all layers placed in it.
+- Edit working files live inside `edit/`, never at the video's top level: `edit/words.json` (word timestamps from transcribing the footage) and `edit/edl.json` (the chosen takes). Source paths inside `edl.json` stay relative to the video folder (e.g. `exports/…`, `library/raw/…`).
 - B-roll lives in `/broll`; find and pull it with the `broll` skill.
 - Media must sit inside the video's folder, so pull assets with `cp -c` (an APFS clone: instant, no extra disk).
 

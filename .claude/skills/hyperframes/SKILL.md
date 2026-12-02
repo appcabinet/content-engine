@@ -13,6 +13,8 @@ HyperFrames renders HTML to video by seeking a paused timeline frame by frame, s
 
 `index.html` is the root composition: it declares the video's variables and mounts one scene per sub-composition from `compositions/`. Media and fonts live in `assets/`. A new project: `npx hyperframes init <dir> --skip-skills --skill=hyperframes`. A website as the subject: `npx hyperframes capture <url> --json`.
 
+**In this repo:** a video's edit is `content/{mm-yyyy}/{title}/edit/`. Save the edit's working files inside it, never in the video's top-level folder: word-level timestamps from transcribing the footage go to `edit/words.json`, and the chosen takes (source, in, out, why) go to `edit/edl.json`. Source paths inside `edl.json` stay relative to the video folder (`exports/…`, `library/raw/…`).
+
 Build what was asked: no voiceover or captions and no new aspect ratio unless the request or the source calls for them; a film over ~15 s that tells something gets music and sound on its visible actions unless the person asked for silence (`references/sound.md`). A new video is 1920×1080 at 30 fps. A question, a hold or a loose idea gets an answer or a proposal, not an edit. Before hand-writing a named effect, transition, caption style, chart or card, search the registry (`/hyperframes-registry`). Any media (a presenter or avatar, footage, voice, music): `/media-use`, which says when HeyGen is needed and what is free. Show real things from their source (the product's screens, the brand's logo, a real place's imagery); draw only what has none.
 
 ## Contract
